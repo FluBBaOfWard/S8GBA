@@ -129,6 +129,7 @@ rawRom:
 //	.incbin "gg/Aerial Assault [v1].gg"
 //	.incbin "gg/Barbie Super Model [Proto].gg"
 //	.incbin "gg/Battletoads (UE).gg"
+//	.incbin "gg/Fantasy Zone Gear [A].gg"
 //	.incbin "gg/Moldorian (JP).gg"
 //	.incbin "gg/Urban Strike (U) [!].gg"
 //	.incbin "gg/X-Men - Mojo World (UE) [!].gg"
@@ -151,6 +152,7 @@ rawRom:
 //	.incbin "coleco/Chuck Norris - Super Kicks (1983) (Xonox).rom"
 //	.incbin "coleco/Congo Bongo (1984).rom" // Mode 2
 //	.incbin "coleco/Cosmic Avenger (1982) (Universal).rom"
+//	.incbin "coleco/Donkey Kong Jr (1982-83).col"
 //	.incbin "coleco/River Raid (1982-84) (Activision) [!].rom" // Mode 0
 //	.incbin "coleco/Smurf - Paint 'n Play Workshop (1983).col" // Mode 3
 //	.incbin "coleco/Spy Hunter (1983-84) (Midway).rom" // Mode 2

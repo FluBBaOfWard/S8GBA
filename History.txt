@@ -1,8 +1,9 @@
 S8GBA revision history
 -=-=-=-=-=-=-=-=-=-=-=-
 
-V1.1.9 - 2026-08-19 (FluBBa)
+V1.1.9 - 2026-12-09 (FluBBa)
 	Added locking of top rows in unscaled mode.
+	Added zip support to HTML builder.
 	Fixed graphics Mode0 cache (Coleco - Up 'N Down).
 	Fixed sprites vertical position in TMS9918 Modes.
 	Fixed HTML builder hanging on old splash screens.

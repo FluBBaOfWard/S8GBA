@@ -36,9 +36,8 @@ On other platforms you can use the [HTML Builder](https://flubbaofward.github.io
 always add the bios files before any normal roms.
 
 The header is defined in Emubase.h, it's 64 bytes long, the size field is in
-little endian, the 32bit id is 0x1A534D53 (LE).
-The name field can be 31 bytes plus a terminating zero.
-There is an example header file included, "sms.header".
+little endian, the 32bit id is 0x1A534D53 (LE). The name field can be 31 bytes
+plus a terminating zero. There is an example header file included, "sms.header".
 
 When the emulator starts, you press L+R to open up the menu.
 Now you can use the cross to navigate the menus, A to select an option, B to

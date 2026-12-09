@@ -16,7 +16,7 @@
 #include "SegaVDP/Version.h"
 #include "SN76496/Version.h"
 
-#define EMUVERSION "V1.1.9 2026-08-02"
+#define EMUVERSION "V1.1.9 2026-12-09"
 
 static void gammaChange(void);
 static void selectMachine(void);
@@ -139,7 +139,7 @@ const MItem fnList9[] = {
 	{"", quickSelectGame},
 };
 static const MItem fnList11[] = {
-	{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine}
+	{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine},{"",selectMachine}/*,{"",selectMachine},{"",selectMachine}*/
 };
 const MItem quitItems[] = {
 	{"Yes", exitEmulator},
@@ -168,7 +168,7 @@ EWRAM_BSS char gameInfoString[32];
 const char *const ctrlTxt[]   = {"1P", "2P"};
 const char *const dispTxt[] = {"Unscaled", "Scaled to fit", "Scaled to aspect"};
 
-const char *const machTxt[] = {"Auto", "SG-1000", "SC-3000", "OMV", "SG-1000 II", "Mark III", "Master System", "Master System 2", "Game Gear", "Mega Drive", "Coleco", "MSX", "Sord M5"};
+const char *const machTxt[] = {"Auto", "SG-1000", "SC-3000", "OMV", "SG-1000 II", "Mark III", "Master System", "Master System 2", "Game Gear", "Mega Drive", "Coleco"/*, "MSX", "Sord M5"*/};
 const char *const bordTxt[] = {"Black", "Border Color", "None"};
 const char *const cntrTxt[] = {"Auto", "US (NTSC)", "Europe (PAL)", "Japan (NTSC)"};
 const char *const joypadTxt[] = {"Auto", "SMS 2 Buttton", "MD 3 Button", "MD 6 Button"};
